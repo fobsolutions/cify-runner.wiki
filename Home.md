@@ -13,11 +13,21 @@ Cify Runner is part of a open source test automation framework called Cify. Runn
 ### Installation
 Add Gradle dependency to your project as following:
 
-> **Usage:**
+``` 
+apply plugin: 'cify-runner'
 
-> 
->TODO
->
+buildscript {
+    repositories {
+        mavenCentral()
+        maven {
+            url "http://fobsolutions.bintray.com/io.cify"
+        }
+    }
+    dependencies {
+        classpath('io.cify:cify-runner:1.0.0')
+    }
+}
+```
 ----------
 
 ### Gradle tasks
