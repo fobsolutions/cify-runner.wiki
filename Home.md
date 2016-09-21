@@ -3,7 +3,7 @@
 1. <a href="#parameters">Available parameters in Cify Runner</a>
 
 <a name="what" />
-## What Is Cify?
+## What Is Cify Runner?
 
 Cify Runner is part of a open source test automation framework called Cify. Runner is responsible for parameters management and test configuration.
 
